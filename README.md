@@ -4,6 +4,12 @@
 
 选曲页 Mirror 右侧的 Practice 可开启分段练习，支持选择起止点、循环和变速。自定义谱面支持在应用 Documents 下按文件夹导入。插件将自定义谱面和原本未解锁谱面的成绩保存在容器的 `Library/PhiPractice/Records` 中。旧版写入的记录会保留。
 
+## 本版更新（v4.0.5-private-records.3）
+
+- 修复 Con::neC 开头双 Hold 命中后白屏的问题。带颜色事件的判定线会保留谱面指定的颜色。已做离屏测试，双接效果尚未在真机验证。
+- 改进噪域渲染和 arc2phi 着色器兼容性。请使用本版配套的打包脚本和版本清单重新打包。
+- 练习面板增加 `Export touches` 开关。开启后，触摸和对应的音符判定会写入 `Documents/Practice-Touches-*.jsonl`，Miss 会单独记录为空触摸。
+
 ## 本地打包
 
 下载 Release 附件并解压，或克隆本仓库。在项目根目录使用 Python 3.11 或更高版本运行以下命令。准备自己的 Phigros iOS 4.0.5 明文 IPA，并将示例输入路径换成实际路径。

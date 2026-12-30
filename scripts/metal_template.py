@@ -6,7 +6,7 @@ import UnityPy
 import lz4.block
 from copy import deepcopy
 
-SLOT = 131072
+SLOT = 384 * 1024  # Keep in sync with METAL_SOURCE_SLOT in metal_material.h.
 MARK = b'PRACTICE_MSL_SOURCE'
 CAB = 'CAB-ed17e000000000000000000000000001'
 
